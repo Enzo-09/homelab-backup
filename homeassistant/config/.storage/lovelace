@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "title": "Home",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Estado notebook"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.192_168_1_106_carga_de_battery"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.192_168_1_106_carga_de_la_cpu"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.192_168_1_106_memoria_libre"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.192_168_1_106_uso_de_cpu"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.192_168_1_106_uso_de_memoria"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Estado backups"
+                },
+                {
+                  "type": "tile",
+                  "entity": "event.backup_automatic_backup"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.backup_backup_manager_state"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.backup_next_scheduled_automatic_backup"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.backup_last_successful_automatic_backup"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.backup_last_attempted_automatic_backup"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Datos iPhone "
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.iphone_de_enzo_battery_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.iphone_de_enzo_storage"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.iphone_de_enzo_steps"
+                },
+                {
+                  "type": "tile",
+                  "entity": "binary_sensor.iphone_de_enzo_focus"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.iphone_de_enzo_ssid"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Pc Pueblo "
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_almacenamiento_c"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_red_e146731af3424779a5a5e21152b792e8"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_red_e4d36431d1e111f094fd806e6f6e6963"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_red_total_network_card_count"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_ultimoactivo"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_ultimoarranque"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.pcpueblo_usodememoria"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.pc_pueblo",
+                  "vertical": false,
+                  "features_position": "bottom"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Datos servidor"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_carga_de_battery"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_carga_de_la_cpu"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_contenedores_activos"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_uso_de_cpu"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_total"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_tiempo_de_funcionamiento"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_uso_de_memoria"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_amd_gpu_gpu_amd0_uso_de_memoria"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.100_124_37_73_amd_gpu_gpu_amd0_uso_del_procesador"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "PC ROSARIO (WINDOWS)"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_almacenamiento_c"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_cargadecpu"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_mostrar_display_count"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_577e3f9a_814b_4bc5_9807_01e18d681f9f_display1"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_estadoenergiamonitor"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_gpuload"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_lastsystemstatechange"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_mostrar_primary_display"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.enzo_almacenamiento_total_disk_count"
+                }
+              ]
+            }
+          ],
+          "header": {
+            "card": {
+              "type": "markdown",
+              "content": "# info dispositivos",
+              "text_only": true
+            }
+          }
+        }
+      ]
+    }
+  }
+}

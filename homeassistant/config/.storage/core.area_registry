@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "minor_version": 9,
+  "key": "core.area_registry",
+  "data": {
+    "areas": [
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:sofa",
+        "id": "salon",
+        "labels": [],
+        "name": "Salón",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-01-23T01:22:09.495915+00:00",
+        "modified_at": "2026-01-23T01:22:09.495921+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:stove",
+        "id": "cocina",
+        "labels": [],
+        "name": "Cocina",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-01-23T01:22:09.496105+00:00",
+        "modified_at": "2026-01-23T01:22:09.496108+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:bed",
+        "id": "dormitorio",
+        "labels": [],
+        "name": "Dormitorio",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-01-23T01:22:09.496200+00:00",
+        "modified_at": "2026-01-23T01:22:09.496202+00:00"
+      }
+    ]
+  }
+}

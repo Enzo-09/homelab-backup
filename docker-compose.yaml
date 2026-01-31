@@ -1,0 +1,351 @@
+services:
+#jellyfin
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    user: "1000:1000"
+    network_mode: "host"
+    volumes:
+      - ./jellyfin/config:/config
+      - ./jellyfin/cache:/cache
+      -  /home/enzo/media:/media:ro
+      - ./data:/data
+    devices:
+      - /dev/dri:/dev/dri
+    restart: unless-stopped
+    environment:
+      - JELLYFIN_PublishedServerUrl=http//192.168.1.102
+
+# home assistant
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    volumes:
+      - ./homeassistant/config:/config
+      - /etc/localtime:/etc/localtime:ro
+    network_mode: "host"
+    privileged: true
+    restart: unless-stopped
+
+#glances
+  glances:
+    image: nicolargo/glances:latest
+    container_name: glances
+    restart: always
+    pid: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - GLANCES_OPT=-w
+    ports:
+      - 61208:61208
+#MQTT
+  mosquitto:
+    image: eclipse-mosquitto
+    container_name: mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+#DUPLICATI
+  duplicati:
+    image: lscr.io/linuxserver/duplicati:latest
+    container_name: duplicati
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Argentina/Buenos_Aires
+    volumes:
+      - ./duplicati/config:/config
+      - /home/enzo/docker:/source
+      - /mnt/backup:/backups
+    ports:
+      - 8200:8200
+    restart: unless-stopped
+
+#ADGUARD HOME (DNS)
+  adguardhome:
+    image: adguard/adguardhome
+    container_name: adguardhome
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./workdir:/opt/adguardhome/work
+      - ./confdir:/opt/adguardhome/conf
+
+#HOMARR
+  homarr:
+    container_name: homarr
+    image: ghcr.io/homarr-labs/homarr:latest
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./homarr_data:/appdata
+    ports:
+      - "7575:7575"
+    environment:
+      - SECRET_ENCRYPTION_KEY=f04b75c35e5f8421dc0b31e377f4cd2129d8cc05017fd2bd53564fd9addacaf7
+
+#BOOKSTACK
+  bookstack:
+    image: lscr.io/linuxserver/bookstack:latest
+    container_name: bookstack
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - APP_URL=http://100.124.37.73:6875  # <--- ¡IMPORTANTE! Pon la IP de tu server aquí
+      - APP_KEY=base64:kEgzbu6uXhqpNH6JbHcoKMltBNGmeTa6H8uL6B9oT08=
+      - DB_HOST=bookstack_db
+      - DB_USERNAME=bookstack
+      - DB_PASSWORD=washintonENZO12
+      - DB_DATABASE=bookstackapp
+    volumes:
+      - ./bookstack_config:/config
+    ports:
+      - 6875:80
+    restart: unless-stopped
+    depends_on:
+      - bookstack_db
+#BDD BOOKSTACK
+  bookstack_db:
+    image: lscr.io/linuxserver/mariadb:latest
+    container_name: bookstack_db
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - MYSQL_ROOT_PASSWORD=washintonENZO12  # Cambia esto
+      - MYSQL_DATABASE=bookstackapp
+      - MYSQL_USER=bookstack
+      - MYSQL_PASSWORD=washintonENZO12  # Debe coincidir con la de arriba
+    volumes:
+      - ./bookstack_db_data:/config
+    restart: unless-stopped
+    healthcheck:  # <--- AGREGA TODO ESTE BLOQUE
+        test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pwashintonENZO012"]
+        interval: 10s
+        timeout: 5s
+        retries: 5
+#CYBERCHEF
+  cyberchef:
+    image: mpepping/cyberchef
+    container_name: cyberchef
+    restart: unless-stopped
+    ports:
+      - "8088:8000" # Puedes cambiar el 8080 si ya lo tienes ocupado
+    mem_limit: 128m # Es muy ligero, no necesita más
+
+#MESHCENTRAL
+  meshcentral:
+    image: ghcr.io/ylianst/meshcentral:latest
+    container_name: meshcentral
+    restart: unless-stopped
+    # Usamos 'host' para simplificar la detección de redes, 
+    # especialmente útil si querés que detecte la IP de Tailscale fácilmente.
+    # Si preferís modo bridge, tenés que mapear puertos explícitamente.
+    network_mode: host
+    environment:
+      - TZ=America/Argentina/Cordoba # Ajustá a tu zona si es necesario
+      # Estas variables son para la configuración inicial, 
+      # pero la mayoría se hace en config.json después.
+      - HOSTNAME=100.124.37.73 # O el "MagicDNS" de tu servidor (ej: servidor-debian)
+      - REVERSE_PROXY=false
+      - REVERSE_PROXY_TLS_PORT=443
+      - IFRAME=false
+      - ALLOW_NEW_ACCOUNTS=true
+      - WEBRTC=true
+    volumes:
+      - ./meshcentral/data:/opt/meshcentral/meshcentral-data
+      - ./meshcentral/user_files:/opt/meshcentral/meshcentral-files
+
+# --- Vikunja (Todo App) ---
+  vikunja:
+    image: vikunja/vikunja
+    container_name: vikunja
+    environment:
+      VIKUNJA_DATABASE_TYPE: sqlite
+      VIKUNJA_SERVICE_JWTSECRET: "hola_este_secreto_no_se_para_que_sirve_xdxdxd" # ¡Cambialo!
+      VIKUNJA_SERVICE_PUBLICURL: http://100.124.37.73:3456/
+      VIKUNJA_DATABASE_PATH: /app/vikunja/db/vikunja.db
+      # Le definimos su carpeta "home" para que no intente escribir en la raíz (/.cache)
+      HOME: /app/vikunja
+    ports:
+      - "3456:3456"
+    volumes:
+      - vikunja-files:/app/vikunja/files
+      - vikunja-db:/app/vikunja/db
+    restart: unless-stopped
+
+  # --- Mealie (Recetario) ---
+  mealie:
+    image: ghcr.io/mealie-recipes/mealie:latest # O :latest
+    container_name: mealie
+    ports:
+      - "9925:9000" # Accederás por el puerto 9925
+    environment:
+      # Configuración para SQLite (recomendado para uso personal)
+      ALLOW_SIGNUP: "true"
+      PUID: 1000
+      PGID: 1000
+      TZ: America/Argentina/Buenos_Aires
+      BASE_URL: http://100.124.37.73:9925 # Tu IP local o de Tailscale
+    volumes:
+      - mealie-data:/app/data/
+    deploy:
+      resources:
+        limits:
+          memory: 1000M # Límite de RAM para no ahogar la notebook vieja
+    restart: always
+
+
+
+
+
+#NTOPNG 
+  ntopng:
+    image: ntop/ntopng:latest
+    container_name: ntopng
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./ntopng_data:/var/lib/ntopng
+    # OJO AQUÍ: Reemplazá 'enp2s0' por el nombre REAL de tu interfaz (ver punto 2)
+    command: >
+      -i enp2s0
+      -w 3000
+      --community
+      -r 127.0.0.1:6379
+    depends_on:
+      - ntopng-redis
+
+  ntopng-redis:
+    image: redis:7-alpine
+    container_name: ntopng-redis
+    restart: unless-stopped
+    network_mode: host
+
+#AUDIOBOOKSHELF
+  audiobookshelf:
+    image: ghcr.io/advplyr/audiobookshelf:latest
+    container_name: audiobookshelf
+    ports:
+      - 13378:80
+    volumes:
+      - /home/enzo/docker/audiobookshelf/config:/config
+      - /home/enzo/docker/audiobookshelf/metadata:/metadata
+      - /home/enzo/docker/audiobookshelf/audiobooks:/audiobooks
+      - /home/enzo/docker/audiobookshelf/podcasts:/podcasts
+    environment:
+      - TZ=America/Argentina/Buenos_Aires
+    restart: unless-stopped
+
+# --- Indexer Manager (El cerebro de las búsquedas) ---
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:latest
+    container_name: prowlarr
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Argentina/Cordoba
+    volumes:
+      - ./config/prowlarr:/config
+    ports:
+      - 9696:9696
+    restart: unless-stopped
+
+  # --- Movies Management ---
+  radarr:
+    image: lscr.io/linuxserver/radarr:latest
+    container_name: radarr
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Argentina/Cordoba
+    volumes:
+      - ./config/radarr:/config
+      - ./data:/data # Mapeo completo para que funcionen los hardlinks
+    ports:
+      - 7878:7878
+    restart: unless-stopped
+
+  # --- Series Management ---
+  sonarr:
+    image: lscr.io/linuxserver/sonarr:latest
+    container_name: sonarr
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Argentina/Cordoba
+    volumes:
+      - ./config/sonarr:/config
+      - ./data:/data
+    ports:
+      - 8989:8989
+    restart: unless-stopped
+
+#QbitTorrent
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Argentina/Cordoba
+      - WEBUI_PORT=8080
+    volumes:
+      - ./config/qbittorrent:/config
+      - ./data/torrents:/data/torrents  # ESTA es la línea clave para que funcione
+    ports:
+      - 8081:8080  # Mapeamos tu puerto deseado (8081) al interno (8080)
+      - 6881:6881
+      - 6881:6881/udp
+    restart: unless-stopped
+
+#para noticias, y cosas frikis de foros
+  freshrss:
+    image: lscr.io/linuxserver/freshrss:latest
+    container_name: freshrss
+    environment:
+      - PUID=1000   # ID de tu usuario (verifica con el comando `id`)
+      - PGID=1000   # ID de tu grupo
+      - TZ=America/Argentina/Buenos_Aires # Ajusta a tu zona horaria
+    volumes:
+      - ./freshrss/config:/config # Carpeta donde se guardará la configuración
+    ports:
+      - 8085:80 # Puerto externo 8085 (cámbialo si ya lo usas) mapeado al 80 interno
+    restart: unless-stopped
+
+#para controlar mis recursos del homelab
+
+  netdata:
+    image: netdata/netdata:latest
+    container_name: netdata
+    ports:
+      - "19999:19999"
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - apparmor:unconfined
+    volumes:
+      - netdataconfig:/etc/netdata
+      - netdatalib:/var/lib/netdata
+      - netdatacache:/var/cache/netdata
+      - /etc/passwd:/host/etc/passwd:ro
+      - /etc/group:/host/etc/group:ro
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /etc/os-release:/host/etc/os-release:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    restart: unless-stopped
+
+volumes:
+  vikunja-files:
+  vikunja-db:
+  mealie-data:
+  netdataconfig:
+  netdatalib:
+  netdatacache:

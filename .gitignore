@@ -1,0 +1,19 @@
+# --- Carpetas Gigantes (NUNCA SUBIR) ---
+data/
+
+# --- Bases de Datos y Datos de Servicios ---
+bookstack_db_data/
+db_data/
+ntopng_data/
+homarr_data/
+
+# --- Archivos especificos de HomeAssistant y otros ---
+# Ignorar la base de datos de historial de HA (se corrompe si se sube)
+homeassistant/*.db
+homeassistant/*.log
+
+# --- Archivos basura generales ---
+*.log
+*.db
+*.sqlite
+.DS_Store

@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "core.restore_state",
+  "data": [
+    {
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-01-30T17:56:49.655468+00:00","last_reported":"2026-01-30T17:56:49.655468+00:00","last_updated":"2026-01-30T17:56:49.655468+00:00","context":{"id":"01KG80SWBQ53DZ9CJ91FH3N4CM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"event.backup_automatic_backup","state":"2026-01-31T08:26:19.359+00:00","attributes":{"event_types":["completed","failed","in_progress"],"event_type":"completed","backup_stage":null,"failed_reason":null,"friendly_name":"Backup Copia de seguridad automática"},"last_changed":"2026-01-31T08:26:19.359962+00:00","last_reported":"2026-01-31T08:26:19.359962+00:00","last_updated":"2026-01-31T08:26:19.359962+00:00","context":{"id":"01KG9JHZAZ4R3APT5GJ8MMV39T","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "last_event_type": "completed",
+        "last_event_attributes": {
+          "backup_stage": null,
+          "failed_reason": null
+        }
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"person.enzo","state":"not_home","attributes":{"editable":true,"id":"enzo","device_trackers":["device_tracker.iphone_de_enzo"],"latitude":-32.948192127038936,"longitude":-60.64066524335433,"gps_accuracy":32,"source":"device_tracker.iphone_de_enzo","user_id":"0de7148601344419a6c6e93906fc0ecf","friendly_name":"Enzo"},"last_changed":"2026-01-30T17:56:49.939740+00:00","last_reported":"2026-01-31T23:35:27.912768+00:00","last_updated":"2026-01-31T23:35:27.912768+00:00","context":{"id":"01KGB6JND8XYEPKTJC07FBPJFK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.iphone_de_enzo_focus","state":"off","attributes":{"icon":"mdi:moon-waning-crescent","friendly_name":"iPhone de Enzo Focus"},"last_changed":"2026-01-30T17:56:50.312250+00:00","last_reported":"2026-01-30T17:56:50.312250+00:00","last_updated":"2026-01-30T17:56:50.312250+00:00","context":{"id":"01KG80SX08JPEF9RMK6GA6G1PZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.iphone_de_enzo","state":"not_home","attributes":{"source_type":"gps","battery_level":55,"latitude":-32.948192127038936,"longitude":-60.64066524335433,"gps_accuracy":32,"altitude":21.01111649583776,"vertical_accuracy":49,"friendly_name":"iPhone de Enzo"},"last_changed":"2026-01-31T23:35:27.912570+00:00","last_reported":"2026-01-31T23:35:27.912570+00:00","last_updated":"2026-01-31T23:35:27.912570+00:00","context":{"id":"01KGB6JND82H464B51KT46SG9W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery-50","friendly_name":"iPhone de Enzo Battery State"},"last_changed":"2026-01-31T13:11:36.837304+00:00","last_reported":"2026-01-31T23:35:28.221548+00:00","last_updated":"2026-01-31T23:35:28.221548+00:00","context":{"id":"01KGB6JNPXERDEETMQPA0B5C79","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Not Charging",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_storage","state":"42.05","attributes":{"Available":"100.92 GB","Available (Important)":"164.71 GB","Available (Opportunistic)":"107.42 GB","Total":"255.45 GB","unit_of_measurement":"% available","icon":"mdi:database","friendly_name":"iPhone de Enzo Storage"},"last_changed":"2026-01-31T23:35:28.221762+00:00","last_reported":"2026-01-31T23:35:28.221762+00:00","last_updated":"2026-01-31T23:35:28.221762+00:00","context":{"id":"01KGB6JNPX760W68AGCBFXM3BD","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "42.05",
+        "native_unit_of_measurement": "% available"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_ssid","state":"Casa Enzo","attributes":{"icon":"mdi:wifi","friendly_name":"iPhone de Enzo SSID"},"last_changed":"2026-01-30T17:56:50.315080+00:00","last_reported":"2026-01-30T17:56:50.315080+00:00","last_updated":"2026-01-30T17:56:50.315080+00:00","context":{"id":"01KG80SX0B237JRXVDDM680EFE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Casa Enzo",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_bssid","state":"f4:c1:14:a0:10:18","attributes":{"icon":"mdi:wifi-star","friendly_name":"iPhone de Enzo BSSID"},"last_changed":"2026-01-30T17:56:50.315373+00:00","last_reported":"2026-01-30T17:56:50.315373+00:00","last_updated":"2026-01-30T17:56:50.315373+00:00","context":{"id":"01KG80SX0BY51HR8XHH28AV1KY","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "f4:c1:14:a0:10:18",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_connection_type","state":"Wi-Fi","attributes":{"icon":"mdi:wifi","friendly_name":"iPhone de Enzo Connection Type"},"last_changed":"2026-01-30T17:56:50.315681+00:00","last_reported":"2026-01-30T17:56:50.315681+00:00","last_updated":"2026-01-30T17:56:50.315681+00:00","context":{"id":"01KG80SX0BB35WDNKN6PWFCHWJ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Wi-Fi",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_battery_level","state":"55","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-50","friendly_name":"iPhone de Enzo Battery Level"},"last_changed":"2026-01-31T23:35:28.221283+00:00","last_reported":"2026-01-31T23:35:28.221283+00:00","last_updated":"2026-01-31T23:35:28.221283+00:00","context":{"id":"01KGB6JNPXFB8CQA4P3WX1N95Y","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 55,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_sim_1","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000001","Carrier Name":"--","Current Radio Technology":"Long-Term Evolution (LTE)","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"iPhone de Enzo SIM 1"},"last_changed":"2026-01-30T17:56:50.316406+00:00","last_reported":"2026-01-30T17:56:50.316406+00:00","last_updated":"2026-01-30T17:56:50.316406+00:00","context":{"id":"01KG80SX0CFY1D7C6AZ2HTX604","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "--",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_sim_2","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000002","Carrier Name":"--","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"iPhone de Enzo SIM 2"},"last_changed":"2026-01-30T17:56:50.316711+00:00","last_reported":"2026-01-30T17:56:50.316711+00:00","last_updated":"2026-01-30T17:56:50.316711+00:00","context":{"id":"01KG80SX0CZWCVX42FKZD52J79","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "--",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_geocoded_location","state":"Ingeniero Araya 961\nS2200 Rosario\nSanta Fe\nArgentina","attributes":{"Administrative Area":"Santa Fe","Areas Of Interest":"N/A","Country":"Argentina","Inland Water":"N/A","ISO Country Code":"AR","Locality":"Rosario","Location":[-32.948192127038936,-60.64066524335433],"Name":"Ingeniero Araya 961","Ocean":"N/A","Postal Code":"S2200","Sub Administrative Area":"Rosario","Sub Locality":"N/A","Sub Thoroughfare":"961","Thoroughfare":"Ingeniero Araya","Time Zone":"America/Argentina/Cordoba","Zones":[],"icon":"mdi:map","friendly_name":"iPhone de Enzo Geocoded Location"},"last_changed":"2026-01-30T17:56:50.317020+00:00","last_reported":"2026-01-31T23:35:28.222811+00:00","last_updated":"2026-01-31T23:35:28.222811+00:00","context":{"id":"01KGB6JNPYE3913J42RT9061YC","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Ingeniero Araya 961\nS2200 Rosario\nSanta Fe\nArgentina",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_last_update_trigger","state":"Background Fetch","attributes":{"icon":"mdi:cellphone-wireless","friendly_name":"iPhone de Enzo Last Update Trigger"},"last_changed":"2026-01-31T23:35:28.222991+00:00","last_reported":"2026-01-31T23:35:28.222991+00:00","last_updated":"2026-01-31T23:35:28.222991+00:00","context":{"id":"01KGB6JNPYQD89E0WD7FVC9JCP","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Background Fetch",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_app_version","state":"2026.1.1","attributes":{"icon":"mdi:cellphone","friendly_name":"iPhone de Enzo App Version"},"last_changed":"2026-01-30T17:56:50.317662+00:00","last_reported":"2026-01-30T17:56:50.317662+00:00","last_updated":"2026-01-30T17:56:50.317662+00:00","context":{"id":"01KG80SX0DX83EBP9W9D5DVXWT","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "2026.1.1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_location_permission","state":"Authorized Always","attributes":{"icon":"mdi:map","friendly_name":"iPhone de Enzo Location permission"},"last_changed":"2026-01-30T17:56:50.318546+00:00","last_reported":"2026-01-30T17:56:50.318546+00:00","last_updated":"2026-01-30T17:56:50.318546+00:00","context":{"id":"01KG80SX0E4A5FGYJ7155FDYJA","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Authorized Always",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_audio_output","state":"Built-in Speaker","attributes":{"icon":"mdi:volume-high","friendly_name":"iPhone de Enzo Audio Output"},"last_changed":"2026-01-30T17:56:50.318917+00:00","last_reported":"2026-01-30T17:56:50.318917+00:00","last_updated":"2026-01-30T17:56:50.318917+00:00","context":{"id":"01KG80SX0EGGKA7FAQC8A9CGDW","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Built-in Speaker",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_distance","state":"1359","attributes":{"unit_of_measurement":"m","icon":"mdi:hiking","friendly_name":"iPhone de Enzo Distance"},"last_changed":"2026-01-30T17:56:50.319281+00:00","last_reported":"2026-01-30T17:56:50.319281+00:00","last_updated":"2026-01-30T17:56:50.319281+00:00","context":{"id":"01KG80SX0FKZPE5D5PD8JB27XR","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 1359,
+        "native_unit_of_measurement": "m"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_floors_ascended","state":"0","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-up","friendly_name":"iPhone de Enzo Floors Ascended"},"last_changed":"2026-01-30T17:56:50.319633+00:00","last_reported":"2026-01-30T17:56:50.319633+00:00","last_updated":"2026-01-30T17:56:50.319633+00:00","context":{"id":"01KG80SX0F8BN9KX7ER0A8F5BJ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 0,
+        "native_unit_of_measurement": "floors"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_activity","state":"Unknown","attributes":{"Confidence":"High","Types":["Unknown"],"icon":"mdi:help-circle","friendly_name":"iPhone de Enzo Activity"},"last_changed":"2026-01-30T17:56:50.319964+00:00","last_reported":"2026-01-30T17:56:50.319964+00:00","last_updated":"2026-01-30T17:56:50.319964+00:00","context":{"id":"01KG80SX0FX4QT0X6CG88EQ5E5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Unknown",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_steps","state":"2236","attributes":{"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"iPhone de Enzo Steps"},"last_changed":"2026-01-30T17:56:50.320304+00:00","last_reported":"2026-01-30T17:56:50.320304+00:00","last_updated":"2026-01-30T17:56:50.320304+00:00","context":{"id":"01KG80SX0GE4EN42DNZ41N3WKK","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 2236,
+        "native_unit_of_measurement": "steps"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_floors_descended","state":"0","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-down","friendly_name":"iPhone de Enzo Floors Descended"},"last_changed":"2026-01-30T17:56:50.320644+00:00","last_reported":"2026-01-30T17:56:50.320644+00:00","last_updated":"2026-01-30T17:56:50.320644+00:00","context":{"id":"01KG80SX0GEZ1T8T5FG2JJH3J7","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 0,
+        "native_unit_of_measurement": "floors"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.iphone_de_enzo_average_active_pace","state":"1","attributes":{"unit_of_measurement":"m/s","icon":"mdi:speedometer","friendly_name":"iPhone de Enzo Average Active Pace"},"last_changed":"2026-01-30T17:56:50.321033+00:00","last_reported":"2026-01-30T17:56:50.321033+00:00","last_updated":"2026-01-30T17:56:50.321033+00:00","context":{"id":"01KG80SX0HVRTTBM5T4WZM5BW6","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 1,
+        "native_unit_of_measurement": "m/s"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-01-30T17:56:50.352583+00:00","last_reported":"2026-01-30T17:56:50.352583+00:00","last_updated":"2026-01-30T17:56:50.352583+00:00","context":{"id":"01KG80SX1GAT6KX49DHBEWZ9D1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.pcpueblo_microfonoactivo","state":"off","attributes":{"icon":"mdi:microphone","friendly_name":"PCPUEBLO micrófonoactivo"},"last_changed":"2026-01-31T22:48:04.741351+00:00","last_reported":"2026-01-31T22:48:04.741351+00:00","last_updated":"2026-01-31T22:48:04.741351+00:00","context":{"id":"01KGB3VWW5JYX7QHN7GHHC3BWK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_gputemperatura","state":"0","attributes":{"state_class":"measurement","unit_of_measurement":"°C","device_class":"temperature","friendly_name":"PCPUEBLO gputemperatura"},"last_changed":"2026-01-31T22:48:04.742438+00:00","last_reported":"2026-01-31T22:48:04.742438+00:00","last_updated":"2026-01-31T22:48:04.742438+00:00","context":{"id":"01KGB3VWW60Y317PS2TGN13D9F","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "0",
+        "native_unit_of_measurement": "°C"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_gpuload","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"PCPUEBLO gpuload"},"last_changed":"2026-01-31T22:48:04.741917+00:00","last_reported":"2026-01-31T22:48:04.741917+00:00","last_updated":"2026-01-31T22:48:04.741917+00:00","context":{"id":"01KGB3VWW5M205DXZNVZ2JPV54","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": null,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_ultimoactivo","state":"2026-01-31T23:41:41+00:00","attributes":{"device_class":"timestamp","icon":"mdi:clock-time-three-outline","friendly_name":"PCPUEBLO último activo"},"last_changed":"2026-01-31T23:41:39.094454+00:00","last_reported":"2026-01-31T23:41:39.094454+00:00","last_updated":"2026-01-31T23:41:39.094454+00:00","context":{"id":"01KGB6XZWP6HE42BX36CPMVC0D","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": {
+          "__type": "<class 'datetime.datetime'>",
+          "isoformat": "2026-01-31T23:41:41+00:00"
+        },
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_ultimoarranque","state":"2026-01-31T22:46:55+00:00","attributes":{"device_class":"timestamp","icon":"mdi:clock-time-three-outline","friendly_name":"PCPUEBLO último arranque"},"last_changed":"2026-01-31T22:48:04.788768+00:00","last_reported":"2026-01-31T22:48:04.788768+00:00","last_updated":"2026-01-31T22:48:04.788768+00:00","context":{"id":"01KGB3VWXM6YGYCJ1VR7FJG86B","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": {
+          "__type": "<class 'datetime.datetime'>",
+          "isoformat": "2026-01-31T22:46:55+00:00"
+        },
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_usodememoria","state":"52.53","attributes":{"state_class":"measurement","unit_of_measurement":"%","icon":"mdi:memory","friendly_name":"PCPUEBLO uso de memoria"},"last_changed":"2026-01-31T23:41:17.859343+00:00","last_reported":"2026-01-31T23:41:17.859343+00:00","last_updated":"2026-01-31T23:41:17.859343+00:00","context":{"id":"01KGB6XB539YVYV8JNBQNW5NQA","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "52.53",
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_red_e146731af3424779a5a5e21152b792e8","state":"Up","attributes":{"Name":"Ethernet","NetworkInterfaceType":"Ethernet","SpeedBitsPerSecond":100000000.0,"OperationalStatus":"Up","DataReceivedMB":46.0,"DataSentMB":17.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["fe80::8e10:552f:8126:2559%15","192.168.1.10"],"MacAddresses":["A0AD9F7E6238"],"Gateways":["192.168.1.1"],"DhcpEnabled":true,"DhcpAddresses":["192.168.1.1"],"DnsEnabled":false,"DnsSuffix":"Home","DnsAddresses":["131.161.234.9","8.8.8.8"],"icon":"mdi:lan","friendly_name":"PCPUEBLO Ethernet"},"last_changed":"2026-01-31T22:48:04.741769+00:00","last_reported":"2026-01-31T23:34:55.017878+00:00","last_updated":"2026-01-31T23:34:55.017878+00:00","context":{"id":"01KGB6HN99ASV5WNR02Z0SJ7S5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_red_e4d36431d1e111f094fd806e6f6e6963","state":"Up","attributes":{"Name":"Loopback Pseudo-Interface 1","NetworkInterfaceType":"Loopback","SpeedBitsPerSecond":1073741824.0,"OperationalStatus":"Up","DataReceivedMB":0.0,"DataSentMB":0.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["::1","127.0.0.1"],"MacAddresses":[],"Gateways":[],"DhcpEnabled":false,"DhcpAddresses":[],"DnsEnabled":false,"DnsSuffix":"","DnsAddresses":["fec0:0:0:ffff::1","fec0:0:0:ffff::2","fec0:0:0:ffff::3"],"icon":"mdi:lan","friendly_name":"PCPUEBLO Loopback Pseudo-Interface 1"},"last_changed":"2026-01-31T22:48:04.742124+00:00","last_reported":"2026-01-31T22:48:04.742124+00:00","last_updated":"2026-01-31T22:48:04.742124+00:00","context":{"id":"01KGB3VWW6TGHZP5S23J14JDC8","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_red_total_network_card_count","state":"3","attributes":{"state_class":"measurement","icon":"mdi:lan","friendly_name":"PCPUEBLO Network Card Count"},"last_changed":"2026-01-31T22:48:04.741839+00:00","last_reported":"2026-01-31T22:48:04.741839+00:00","last_updated":"2026-01-31T22:48:04.741839+00:00","context":{"id":"01KGB3VWW5GJ4964EYEKASVJTR","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "3",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_almacenamiento_c","state":"C","attributes":{"Name":"C","Label":"-","FileSystem":"NTFS","TotalSizeMB":999191.0,"AvailableSpaceMB":506263.0,"UsedSpaceMB":492928.0,"AvailableSpacePercentage":51,"UsedSpacePercentage":49,"icon":"mdi:harddisk","friendly_name":"PCPUEBLO C"},"last_changed":"2026-01-31T22:48:04.742369+00:00","last_reported":"2026-01-31T23:31:26.985516+00:00","last_updated":"2026-01-31T23:31:26.985516+00:00","context":{"id":"01KGB6BA49WEBVB2AV4SZM6AW1","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "C",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_almacenamiento_total_disk_count","state":"1","attributes":{"state_class":"measurement","icon":"mdi:harddisk","friendly_name":"PCPUEBLO Total Disk Count"},"last_changed":"2026-01-31T22:48:04.741562+00:00","last_reported":"2026-01-31T22:48:04.741562+00:00","last_updated":"2026-01-31T22:48:04.741562+00:00","context":{"id":"01KGB3VWW5MQP908D1CB75EE90","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.pcpueblo_red_3721766942da4657a55b0d995d328250","state":"Up","attributes":{"Name":"Tailscale","NetworkInterfaceType":"53","SpeedBitsPerSecond":100000000000.0,"OperationalStatus":"Up","DataReceivedMB":1.0,"DataSentMB":1.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["fd7a:115c:a1e0::e101:bc26","fe80::4625:e3f6:30c:402%5","100.97.188.6"],"MacAddresses":[],"Gateways":[],"DhcpEnabled":false,"DhcpAddresses":[],"DnsEnabled":false,"DnsSuffix":"tail1e5590.ts.net","DnsAddresses":["100.100.100.100"],"icon":"mdi:lan","friendly_name":"PCPUEBLO Tailscale"},"last_changed":"2026-01-31T22:48:04.742060+00:00","last_reported":"2026-01-31T23:37:40.804355+00:00","last_updated":"2026-01-31T23:37:40.804355+00:00","context":{"id":"01KGB6PQ649ET1FYT88TE5GNAY","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_usuarioregistrado","state":"HACKER","attributes":{"icon":"mdi:account-group","friendly_name":"DESKTOP-59DF65J-satellite usuario registrado"},"last_changed":"2026-01-31T22:48:37.614085+00:00","last_reported":"2026-01-31T22:48:37.614085+00:00","last_updated":"2026-01-31T22:48:37.614085+00:00","context":{"id":"01KGB3WWZE3BKZDG8YHNP48Z6F","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "HACKER",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_ultimoarranque","state":"2026-01-31T22:46:55+00:00","attributes":{"device_class":"timestamp","icon":"mdi:clock-time-three-outline","friendly_name":"DESKTOP-59DF65J-satellite último arranque"},"last_changed":"2026-01-31T22:48:37.882720+00:00","last_reported":"2026-01-31T22:48:37.882720+00:00","last_updated":"2026-01-31T22:48:37.882720+00:00","context":{"id":"01KGB3WX7T9WCTPXZH619R9SYJ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": {
+          "__type": "<class 'datetime.datetime'>",
+          "isoformat": "2026-01-31T22:46:55+00:00"
+        },
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_gpuload","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"DESKTOP-59DF65J-satellite gpuload"},"last_changed":"2026-01-31T22:48:37.614444+00:00","last_reported":"2026-01-31T22:48:37.614444+00:00","last_updated":"2026-01-31T22:48:37.614444+00:00","context":{"id":"01KGB3WWZEQ5MA05HM91Q47N1S","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": null,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_gputemperatura","state":"0","attributes":{"state_class":"measurement","unit_of_measurement":"°C","device_class":"temperature","friendly_name":"DESKTOP-59DF65J-satellite gputemperatura"},"last_changed":"2026-01-31T22:48:37.614286+00:00","last_reported":"2026-01-31T22:48:37.614286+00:00","last_updated":"2026-01-31T22:48:37.614286+00:00","context":{"id":"01KGB3WWZEFFEX6GRDC8BNQA8B","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "0",
+        "native_unit_of_measurement": "°C"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_usodememoria","state":"52.55","attributes":{"state_class":"measurement","unit_of_measurement":"%","icon":"mdi:memory","friendly_name":"DESKTOP-59DF65J-satellite uso de memoria"},"last_changed":"2026-01-31T23:41:46.271869+00:00","last_reported":"2026-01-31T23:41:46.271869+00:00","last_updated":"2026-01-31T23:41:46.271869+00:00","context":{"id":"01KGB6Y6WZK21MVN3KFPK5EDRE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "52.55",
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_red_e146731af3424779a5a5e21152b792e8","state":"Up","attributes":{"Name":"Ethernet","NetworkInterfaceType":"Ethernet","SpeedBitsPerSecond":100000000.0,"OperationalStatus":"Up","DataReceivedMB":46.0,"DataSentMB":17.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["fe80::8e10:552f:8126:2559%15","192.168.1.10"],"MacAddresses":["A0AD9F7E6238"],"Gateways":["192.168.1.1"],"DhcpEnabled":true,"DhcpAddresses":["192.168.1.1"],"DnsEnabled":false,"DnsSuffix":"Home","DnsAddresses":["131.161.234.9","8.8.8.8"],"icon":"mdi:lan","friendly_name":"DESKTOP-59DF65J-satellite Ethernet"},"last_changed":"2026-01-31T22:48:37.614566+00:00","last_reported":"2026-01-31T23:34:41.034176+00:00","last_updated":"2026-01-31T23:34:41.034176+00:00","context":{"id":"01KGB6H7MAF8TNRGS2KCJWGSNE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_red_e4d36431d1e111f094fd806e6f6e6963","state":"Up","attributes":{"Name":"Loopback Pseudo-Interface 1","NetworkInterfaceType":"Loopback","SpeedBitsPerSecond":1073741824.0,"OperationalStatus":"Up","DataReceivedMB":0.0,"DataSentMB":0.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["::1","127.0.0.1"],"MacAddresses":[],"Gateways":[],"DhcpEnabled":false,"DhcpAddresses":[],"DnsEnabled":false,"DnsSuffix":"","DnsAddresses":["fec0:0:0:ffff::1","fec0:0:0:ffff::2","fec0:0:0:ffff::3"],"icon":"mdi:lan","friendly_name":"DESKTOP-59DF65J-satellite Loopback Pseudo-Interface 1"},"last_changed":"2026-01-31T22:48:37.614341+00:00","last_reported":"2026-01-31T22:48:37.614341+00:00","last_updated":"2026-01-31T22:48:37.614341+00:00","context":{"id":"01KGB3WWZEK3BANHCMMF05KVFY","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_red_total_network_card_count","state":"3","attributes":{"state_class":"measurement","icon":"mdi:lan","friendly_name":"DESKTOP-59DF65J-satellite Network Card Count"},"last_changed":"2026-01-31T22:48:37.614618+00:00","last_reported":"2026-01-31T22:48:37.614618+00:00","last_updated":"2026-01-31T22:48:37.614618+00:00","context":{"id":"01KGB3WWZE7CCSN27D4Y6G9X82","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "3",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_almacenamiento_c","state":"C","attributes":{"Name":"C","Label":"-","FileSystem":"NTFS","TotalSizeMB":999191.0,"AvailableSpaceMB":506263.0,"UsedSpaceMB":492928.0,"AvailableSpacePercentage":51,"UsedSpacePercentage":49,"icon":"mdi:harddisk","friendly_name":"DESKTOP-59DF65J-satellite C"},"last_changed":"2026-01-31T22:48:37.614150+00:00","last_reported":"2026-01-31T23:31:08.681248+00:00","last_updated":"2026-01-31T23:31:08.681248+00:00","context":{"id":"01KGB6AR89G7BJTNXMCT4653HE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "C",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_almacenamiento_total_disk_count","state":"1","attributes":{"state_class":"measurement","icon":"mdi:harddisk","friendly_name":"DESKTOP-59DF65J-satellite Total Disk Count"},"last_changed":"2026-01-31T22:48:37.613970+00:00","last_reported":"2026-01-31T22:48:37.613970+00:00","last_updated":"2026-01-31T22:48:37.613970+00:00","context":{"id":"01KGB3WWZD3EZPT3EQ7S9SVKD0","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.desktop_59df65j_satellite_red_3721766942da4657a55b0d995d328250","state":"Up","attributes":{"Name":"Tailscale","NetworkInterfaceType":"53","SpeedBitsPerSecond":100000000000.0,"OperationalStatus":"Up","DataReceivedMB":1.0,"DataSentMB":1.0,"IncomingPacketsDiscarded":0.0,"IncomingPacketsWithErrors":0.0,"IncomingPacketsWithUnknownProtocol":0.0,"OutgoingPacketsDiscarded":0.0,"OutgoingPacketsWithErrors":0.0,"IpAddresses":["fd7a:115c:a1e0::e101:bc26","fe80::4625:e3f6:30c:402%5","100.97.188.6"],"MacAddresses":[],"Gateways":[],"DhcpEnabled":false,"DhcpAddresses":[],"DnsEnabled":false,"DnsSuffix":"tail1e5590.ts.net","DnsAddresses":["100.100.100.100"],"icon":"mdi:lan","friendly_name":"DESKTOP-59DF65J-satellite Tailscale"},"last_changed":"2026-01-31T22:48:37.614393+00:00","last_reported":"2026-01-31T23:37:42.878223+00:00","last_updated":"2026-01-31T23:37:42.878223+00:00","context":{"id":"01KGB6PS6YM1W919XBM767JWJE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Up",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_cargadecpu","state":"5","attributes":{"state_class":"measurement","unit_of_measurement":"%","icon":"mdi:chart-areaspline","friendly_name":"ENZO carga de cpu"},"last_changed":"2026-01-31T23:41:50.675902+00:00","last_reported":"2026-01-31T23:41:50.675902+00:00","last_updated":"2026-01-31T23:41:50.675902+00:00","context":{"id":"01KGB6YB6KKD761JJ1287218C1","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "5",
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_mostrar_display_count","state":"1","attributes":{"state_class":"measurement","icon":"mdi:monitor","friendly_name":"ENZO Display Count"},"last_changed":"2026-01-31T22:33:24.881707+00:00","last_reported":"2026-01-31T22:33:24.881707+00:00","last_updated":"2026-01-31T22:33:24.881707+00:00","context":{"id":"01KGB311MH09JFH89HTWXQEVT7","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_mostrar_primary_display","state":"DISPLAY1","attributes":{"icon":"mdi:monitor","friendly_name":"ENZO Primary Display"},"last_changed":"2026-01-31T22:33:24.881581+00:00","last_reported":"2026-01-31T22:33:24.881581+00:00","last_updated":"2026-01-31T22:33:24.881581+00:00","context":{"id":"01KGB311MHJY33V80294VZFYJF","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "DISPLAY1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_577e3f9a_814b_4bc5_9807_01e18d681f9f_display1","state":"DISPLAY1","attributes":{"Name":"DISPLAY1","Resolution":"1920x1080","Width":1920,"Height":1080,"VirtualResolution":"1920x1080","VirtualWidth":1920,"VirtualHeight":1080,"BitsPerPixel":32,"PrimaryDisplay":true,"WorkingArea":"1920x1032","WorkingAreaWidth":1920,"WorkingAreaHeight":1032,"RotatedDegrees":0,"icon":"mdi:monitor","friendly_name":"ENZO DISPLAY1"},"last_changed":"2026-01-31T22:33:24.881829+00:00","last_reported":"2026-01-31T22:33:24.881829+00:00","last_updated":"2026-01-31T22:33:24.881829+00:00","context":{"id":"01KGB311MH050HGG618ZS3NMZ4","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "DISPLAY1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_gpuload","state":".89","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"ENZO gpuload"},"last_changed":"2026-01-31T23:41:54.695357+00:00","last_reported":"2026-01-31T23:41:54.695357+00:00","last_updated":"2026-01-31T23:41:54.695357+00:00","context":{"id":"01KGB6YF4747Y8ZQN7THMFAB7Z","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": ".89",
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_lastsystemstatechange","state":"ApplicationStarted","attributes":{"icon":"mdi:cog","friendly_name":"ENZO lastsystemstatechange"},"last_changed":"2026-01-31T22:33:24.881983+00:00","last_reported":"2026-01-31T22:33:24.881983+00:00","last_updated":"2026-01-31T22:33:24.881983+00:00","context":{"id":"01KGB311MHXHY58VR5484G1EW8","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "ApplicationStarted",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_estadoenergiamonitor","state":"PowerOff","attributes":{"icon":"mdi:monitor","friendly_name":"ENZO estadoenergiamonitor"},"last_changed":"2026-01-31T22:33:24.881645+00:00","last_reported":"2026-01-31T22:33:24.881645+00:00","last_updated":"2026-01-31T22:33:24.881645+00:00","context":{"id":"01KGB311MHH08YYVK8F0RVA4KW","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "PowerOff",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_almacenamiento_c","state":"Disco M2","attributes":{"Name":"C","Label":"Disco M2","FileSystem":"NTFS","TotalSizeMB":1022185.0,"AvailableSpaceMB":543457.0,"UsedSpaceMB":478728.0,"AvailableSpacePercentage":53,"UsedSpacePercentage":47,"icon":"mdi:harddisk","friendly_name":"ENZO C"},"last_changed":"2026-01-31T22:33:24.882030+00:00","last_reported":"2026-01-31T23:41:54.696800+00:00","last_updated":"2026-01-31T23:41:54.696800+00:00","context":{"id":"01KGB6YF48X2ZN4KVMJQH6KBHB","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Disco M2",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.enzo_almacenamiento_total_disk_count","state":"1","attributes":{"state_class":"measurement","icon":"mdi:harddisk","friendly_name":"ENZO Total Disk Count"},"last_changed":"2026-01-31T22:33:24.881455+00:00","last_reported":"2026-01-31T22:33:24.881455+00:00","last_updated":"2026-01-31T22:33:24.881455+00:00","context":{"id":"01KGB311MHQM0BY6YNETGJWR8H","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-01-31T23:41:55.262967+00:00"
+    }
+  ]
+}
